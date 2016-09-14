@@ -1,0 +1,1 @@
+Feedback on the setup script? Questions? Tag @scottleibrand @danamlewis in [in Gitter](https://gitter.im/nightscout/intend-to-bolus)
