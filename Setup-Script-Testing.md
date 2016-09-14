@@ -2,7 +2,7 @@ Testers wanted!
 
 __Needed:__ Raspberry Pi OR Edison Ubilinux
 
-__Note:__ Currently for G4. If you have G5 or Enlite, you can run it but need to make notes about what doesn't work so we can incorporate them into the script!
+__Note:__ Currently for G4. If you have G5 or Enlite, you can run it, but you'll need to make notes about what doesn't work, fix the issues you can, and then share your changes so we can incorporate them into the script!
 
 __Warning:__ does not yet support mmol/L yet, either ^ same disclaimer applies
 
