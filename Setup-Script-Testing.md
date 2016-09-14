@@ -2,9 +2,7 @@ Testers wanted!
 
 __Needed:__ Raspberry Pi OR Edison Ubilinux
 
-__Note:__ Currently for G4. If you have G5 or Enlite, you can run it, but you'll need to make notes about what doesn't work, fix the issues you can, and then share your changes so we can incorporate them into the script!
-
-__Warning:__ does not yet support mmol/L yet, either ^ same disclaimer applies
+__Note:__ Currently pulls BG (mg/dL only) from a Dexcom G4 over USB and/or from Nightscout. If you have G5 or Enlite, you can run it and pull BG from NS.  If you run into any issues, or want to do anything that's not yet supported, we need you to need to make notes about what doesn't work, fix the issues you can, and then share your changes so we can incorporate them into the script!
 
 You can run the following without affecting your existing loop setup: it will just create a new loop directory, and then you can either run that in cron or manually. The idea behind this (oref0-setup.sh) is that it will be an easy way to set up a fully working max_iob=0 loop, so you can spend your time testing whether it would do the right thing, rather than troubleshooting linux stuff and trying to get report and alias names correct.
 
