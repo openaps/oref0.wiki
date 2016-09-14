@@ -16,4 +16,4 @@ run `~/src/oref0/bin/oref0-setup.sh` for usage
 
 
 --
-Feedback on the setup script? Questions? Tag @scottleibrand @danamlewis in [in Gitter](https://gitter.im/nightscout/intend-to-bolus)
+Feedback on the setup script? Questions? Tag @scottleibrand @danamlewis [in Gitter](https://gitter.im/nightscout/intend-to-bolus)
