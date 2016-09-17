@@ -1,16 +1,19 @@
 Testers wanted!
 
-__Needed:__ Raspberry Pi OR Edison Ubilinux
+__Compatible with:__ Raspberry Pi or Edison Ubilinux
 
 __Note:__ Currently pulls BG (mg/dL only) from a Dexcom G4 over USB and/or from Nightscout. If you have G5 or Enlite, you can run it and pull BG from NS.  If you run into any issues, or want to do anything that's not yet supported, we need you to need to make notes about what doesn't work, fix the issues you can, and then share your changes so we can incorporate them into the script!
 
 You can run the following without affecting your existing loop setup: it will just create a new loop directory, and then you can either run that in cron or manually. The idea behind this (oref0-setup.sh) is that it will be an easy way to set up a fully working max_iob=0 loop, so you can spend your time testing whether it would do the right thing, rather than troubleshooting linux stuff and trying to get report and alias names correct.
 
+__Step 0:__
+Make sure you have openaps installed per http://openaps.readthedocs.io/en/latest/docs/walkthrough/phase-0/openaps.html
+
 __Step 1:__
 run `cd ~/src && git clone -b dev git://github.com/openaps/oref0.git || (cd oref0 && git checkout dev && git pull)` to pull/clone the latest oref0 dev
 
 __Step 2:__ 
-run `~/src/oref0/bin/oref0-setup.sh` for usage
+run `~/src/oref0/bin/oref0-setup.sh` to run the script interactively, or get usage guidelines for providing inputs as command line arguments.
 
 
 --
