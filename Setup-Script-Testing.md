@@ -13,7 +13,7 @@ __Step 1:__
 run `cd ~/src && git clone -b dev git://github.com/openaps/oref0.git || (cd oref0 && git checkout dev && git pull)` to pull/clone the latest oref0 dev
 
 __Step 2:__ 
-run `~/src/oref0/bin/oref0-setup.sh` to run the script interactively, or get usage guidelines for providing inputs as command line arguments.
+run `cd && ~/src/oref0/bin/oref0-setup.sh` to run the script interactively, or get usage guidelines for providing inputs as command line arguments.
 
 
 --
