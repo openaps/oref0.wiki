@@ -2,7 +2,7 @@ Testers wanted!
 
 __Compatible with:__ Raspberry Pi or Edison Ubilinux
 
-__Note:__ Currently pulls BG (mg/dL only) from a Dexcom G4 over USB and/or from Nightscout. If you have G5 or Enlite, you can run it and pull BG from NS.  If you run into any issues, or want to do anything that's not yet supported, we need you to need to make notes about what doesn't work, fix the issues you can, and then share your changes so we can incorporate them into the script!
+__Note:__ Currently pulls BG (mg/dL only in dev; mmol/L in oref0-setup branch) from a Dexcom G4 (or G5 in oref0-setup branch) over USB and/or from Nightscout. If you have Enlite already uploading to NS, you can pull BG from NS.  If you run into any issues, or want to do anything that's not yet supported, please make notes about what doesn't work, fix the issues you can, and then share your changes so we can incorporate them into the script!
 
 __Update:__ mmol/L and G5 are now both supported in the oref0-setup branch of oref0, and a [PR](https://github.com/openaps/oref0/pull/216) is open to merge those once someone has tested them.  To test, run `cd oref0 && git checkout oref0-setup && git pull` after step 1 below, and then comment on the PR with your findings.
 
