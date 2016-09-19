@@ -14,14 +14,11 @@ Make sure you have openaps installed per http://openaps.readthedocs.io/en/latest
 `curl -s https://raw.githubusercontent.com/openaps/docs/master/scripts/quick-packages.sh | bash -`
 
 __Step 1:__
-Run:
+Pull/clone the latest oref0 dev by running:
 
 `mkdir -p ~/src; cd ~/src && git clone -b dev git://github.com/openaps/oref0.git || (cd oref0 && git checkout dev && git pull)`
 
-to pull/clone the latest oref0 dev
-
 __Step 2:__ 
-Run:
 
 `cd && ~/src/oref0/bin/oref0-setup.sh`
 
