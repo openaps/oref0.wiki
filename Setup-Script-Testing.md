@@ -9,16 +9,22 @@ __Update:__ mmol/L and G5 are now both supported in the oref0-setup branch of or
 You can run the following without affecting your existing loop setup: it will just create a new loop directory, and then you can either run that in cron or manually. The idea behind this (oref0-setup.sh) is that it will be an easy way to set up a fully working max_iob=0 loop, so you can spend your time testing whether it would do the right thing, rather than troubleshooting linux stuff and trying to get report and alias names correct.
 
 __Step 0:__
-Make sure you have openaps installed per http://openaps.readthedocs.io/en/latest/docs/walkthrough/phase-0/openaps.html (run `curl -s https://raw.githubusercontent.com/openaps/docs/master/scripts/quick-packages.sh | bash -`)
+Make sure you have openaps installed per http://openaps.readthedocs.io/en/latest/docs/walkthrough/phase-0/openaps.html - run: 
+`curl -s https://raw.githubusercontent.com/openaps/docs/master/scripts/quick-packages.sh | bash -`
 
 __Step 1:__
-run `mkdir -p ~/src; cd ~/src && git clone -b dev git://github.com/openaps/oref0.git || (cd oref0 && git checkout dev && git pull)` to pull/clone the latest oref0 dev
+Run:
+`mkdir -p ~/src; cd ~/src && git clone -b dev git://github.com/openaps/oref0.git || (cd oref0 && git checkout dev && git pull)`
+to pull/clone the latest oref0 dev
 
 __Step 2:__ 
-run `cd && ~/src/oref0/bin/oref0-setup.sh` to run the script interactively, or get usage guidelines for providing inputs as command line arguments.
+Run:
+`cd && ~/src/oref0/bin/oref0-setup.sh`
+to run the script interactively, or get usage guidelines for providing inputs as command line arguments.
 
 __Step 3:__ 
-When you decide to enable the new loop in cron, follow the log file (and watch Nightscout) to make sure that it is working properly: `tail -F /var/log/openaps/pump-loop.log`
+When you decide to enable the new loop in cron, follow the log file (and watch Nightscout) to make sure that it is working properly:
+`tail -F /var/log/openaps/pump-loop.log`
 
 --
 Feedback on the setup script? Questions? Tag @scottleibrand @danamlewis [in Gitter](https://gitter.im/nightscout/intend-to-bolus)
