@@ -17,6 +17,8 @@ run `mkdir -p ~/src; cd ~/src && git clone -b dev git://github.com/openaps/oref0
 __Step 2:__ 
 run `cd && ~/src/oref0/bin/oref0-setup.sh` to run the script interactively, or get usage guidelines for providing inputs as command line arguments.
 
+__Step 3:__ 
+When you decide to enable the new loop in cron, follow the log file (and watch Nightscout) to make sure that it is working properly: `tail -F /var/log/openaps/pump-loop.log`
 
 --
 Feedback on the setup script? Questions? Tag @scottleibrand @danamlewis [in Gitter](https://gitter.im/nightscout/intend-to-bolus)
