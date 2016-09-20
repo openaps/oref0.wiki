@@ -6,6 +6,8 @@ __Compatible with:__ Raspberry Pi or Edison Ubilinux
 
 __Note:__ Currently pulls BG (mg/dL or mmol/L) from a Dexcom G4 (or G5) over USB and/or from Nightscout. If you have Enlite already uploading to NS, you can pull BG from NS.  If you run into any issues, or want to do anything that's not yet supported, please make notes about what doesn't work, fix the issues you can, and then share your changes so we can incorporate them into the script!
 
+__Update:__ Medtronic (Enlite) CGM support is now ready for testing: https://github.com/openaps/oref0/pull/219
+
 You can run the following without affecting your existing loop setup: it will just create a new loop directory, and then you can either run that in cron or manually. The idea behind this (oref0-setup.sh) is that it will be an easy way to set up a fully working max_iob=0 loop, so you can spend your time testing whether it would do the right thing, rather than troubleshooting linux stuff and trying to get report and alias names correct.
 
 __Step 0:__
