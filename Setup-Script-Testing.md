@@ -1,6 +1,7 @@
 Testers wanted!
 
-We've created an oref0-setup.sh script that can help set up a complete working loop configuration from scratch in just a few minutes. This is in pursuit of our community goal to simplify the technical aspects of setting up a DIY closed loop - while still emphasizing that this is a DIY project that you have personal responsibility for.  We also want to encourage you to spend more time and energy exploring whether the algorithm you choose to use is doing what you want it to do and that it aligns with how you might manually choose to take action.
+We've created an oref0-setup.sh script that can help set up a complete working loop configuration from scratch in just a few minutes. This is in pursuit of our community goal to simplify the technical aspects of setting up a DIY closed loop - __while still emphasizing that this is a DIY project that you have personal responsibility for__.  We also want to encourage you to spend more time and energy exploring whether the algorithm you choose to use is doing what you want it to do and that it aligns with how you might manually choose to take action.
+
 __Compatible with:__ Raspberry Pi or Edison Ubilinux
 
 __Note:__ Currently pulls BG (mg/dL or mmol/L) from a Dexcom G4 (or G5) over USB and/or from Nightscout. If you have Enlite already uploading to NS, you can pull BG from NS.  If you run into any issues, or want to do anything that's not yet supported, please make notes about what doesn't work, fix the issues you can, and then share your changes so we can incorporate them into the script!
