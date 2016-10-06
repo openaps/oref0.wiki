@@ -13,6 +13,10 @@ Make sure you have openaps installed per http://openaps.readthedocs.io/en/latest
 
 `curl -s https://raw.githubusercontent.com/openaps/docs/master/scripts/quick-packages.sh | bash -`
 
+You must also use the package manager to install development branches
+
+curl -s https://raw.githubusercontent.com/openaps/docs/master/scripts/quick-src.sh | bash -
+
 __Step 1:__
 Pull/clone the latest oref0 dev by running:
 
@@ -25,6 +29,12 @@ __Step 2:__
 to run the script interactively, or get usage guidelines for providing inputs as command line arguments.
 
 __Note:__ If you're using the 915MHz Explorer board, you'll need to log in as root to run oref0-setup.sh, as the mraa package doesn't yet support running under an ordinary user account.
+
+alternatively you can send command-line parameters on the terminal so that you don't have to use the interactive mode.
+
+an example
+   
+cd && ~/src/oref0/bin/oref0-setup.sh --dir=myopenaps --serial=123456 --tty=/dev/ttyMFD1 --max_iob=0 --ns-host=https://HiMom.herokuapp.com --api-secret=123456789123 --cgm=MDT  --enable='autosens meal' 
 
 __Step 3:__ 
 When you decide to enable the new loop in cron, follow the log file (and watch Nightscout) to make sure that it is working properly:
