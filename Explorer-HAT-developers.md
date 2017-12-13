@@ -6,3 +6,4 @@ for the Explorer HAT.  If you'd like to volunteer, please edit and add yourself 
 - @cluckj
 - @alimhassam
 - @cjo20
+- @lilducky
