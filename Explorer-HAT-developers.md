@@ -10,3 +10,4 @@ for the Explorer HAT.  If you'd like to volunteer, please edit and add yourself 
 - @SebastienLussier
 - @In-10-City
 - @diabeticdude2
+- @sulkaharo
