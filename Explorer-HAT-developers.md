@@ -11,3 +11,4 @@ for the Explorer HAT.  If you'd like to volunteer, please edit and add yourself 
 - @In-10-City
 - @diabeticdude2
 - @sulkaharo
+- @ochenmiller
