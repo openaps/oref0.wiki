@@ -1,3 +1,5 @@
+todo list for integrating ecc1's medtronic Go package into OpenAPS:
+
 # JSON formatting:
 ## mdt:
 * -basal
