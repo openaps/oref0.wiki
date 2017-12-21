@@ -49,11 +49,25 @@ todo list for integrating ecc1's medtronic Go package into OpenAPS:
 
 * -carbunits
 * -clock
+----
+"2017-12-21T14:32:01-05:00"
+----
+
 * -glucoseunits
+
 * -history?
+
 * -model
+----
+"723"
+----
+
 * -pumpid
 * -reservoir
+----
+224.9
+----
+
 * -sensitivities
 ----
 {
