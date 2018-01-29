@@ -1,9 +1,19 @@
-todo list for integrating ecc1's medtronic Go package into OpenAPS:
+**Todo list for integrating ecc1's medtronic Go package into OpenAPS:**
 
-* Better pumphistory handling
-* Detect & reboot on radio errors?
-* Rewrite installer
-* Binaries for distribution?
-* Esc button presses
-* Figure out how long to wait for bolus response packet?
+* ✔ Esc button presses
 * Set device clocks (oref0-set-device-clocks)
+* Resume pump
+* Pull MDT CGM from pump
+
+Lower-priority:
+
+* Better pumphistory handling?
+* Detect & reboot on radio errors?
+* Figure out how long to wait for bolus response packet?
+* Rewrite installer to use binaries instead of installing Go (must be platform/SPI specific)
+
+**Removing openaps command, mmeowlink, and decocare:**
+
+* Rewrite insulin sensitivities to not use openaps command
+* ns-loop
+* Track down other places where openaps is called
