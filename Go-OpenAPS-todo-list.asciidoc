@@ -1,7 +1,7 @@
 **Todo list for integrating ecc1's medtronic Go package into OpenAPS:**
 
 * ✔ Esc button presses
-* Set device clocks (oref0-set-device-clocks)
+* ✔ Set pump clock
 * ✔ Resume pump
 * Pull MDT CGM from pump
 
