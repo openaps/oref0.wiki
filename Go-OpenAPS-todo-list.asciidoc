@@ -2,7 +2,7 @@
 
 * ✔ Esc button presses
 * Set device clocks (oref0-set-device-clocks)
-* Resume pump
+* ✔ Resume pump
 * Pull MDT CGM from pump
 
 Lower-priority:
