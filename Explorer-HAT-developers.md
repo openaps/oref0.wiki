@@ -14,6 +14,7 @@ for the Explorer HAT.  If you'd like to volunteer, please edit and add yourself 
 - @ochenmiller
 - @PieterGit
 - @awaxa
+- @dcacklam
 - @dburren
 - @rdsteed
 - @mhaeberli
