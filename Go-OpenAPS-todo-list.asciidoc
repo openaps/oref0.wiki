@@ -13,5 +13,6 @@ Lower-priority:
 **Removing openaps command, mmeowlink, and decocare:**
 
 * Rewrite insulin sensitivities to not use openaps command
-* ns-loop
+* ✔ ns-loop
+* MDT CGM stuff in oref0-ns-loop.sh
 * Track down other places where openaps is called
