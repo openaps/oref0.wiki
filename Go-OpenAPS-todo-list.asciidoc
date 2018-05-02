@@ -7,7 +7,7 @@
 
 Lower-priority:
 
-* ✔ Better pumphistory handling?
+* ✔ Better pumphistory handling
 * ✔ Rewrite installer to use binaries instead of installing Go (must be platform/SPI specific)
 
 **Removing openaps command, mmeowlink, and decocare:**
