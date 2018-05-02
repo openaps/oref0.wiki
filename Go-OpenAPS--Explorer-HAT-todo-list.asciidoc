@@ -4,15 +4,20 @@
 * ✔ Set pump clock
 * ✔ Resume pump
 * Pull MDT CGM from pump
-
-Lower-priority:
-
 * ✔ Better pumphistory handling
 * ✔ Rewrite installer to use binaries instead of installing Go (must be platform/SPI specific)
 
-**Removing openaps command, mmeowlink, and decocare:**
+**Deprecating openaps command, mmeowlink, and decocare:**
 
 * Rewrite insulin_sensitivities_raw.json processor to not use openaps command
 * ✔ ns-loop
 * MDT CGM stuff in oref0-ns-loop.sh
 * Track down other places where openaps is called
+
+**Explorer HAT todo/wishlist:**
+
+* Migrate to systemd version of button control listener 
+* Menu options for adding carbs
+* Menu options for removing carbs 
+* Better temp target input
+* status.js: on-screen pump suspend notification, show target(s), fix screen-scroll bug
