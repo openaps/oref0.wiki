@@ -6,6 +6,7 @@
 * Pull MDT CGM from pump
 * ✔ Better pumphistory handling
 * ✔ Rewrite installer to use binaries instead of installing Go (must be platform/SPI specific)
+* Test UART compatibility 
 
 **Deprecating openaps command, mmeowlink, and decocare:**
 
