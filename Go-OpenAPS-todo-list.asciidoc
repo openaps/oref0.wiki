@@ -7,10 +7,8 @@
 
 Lower-priority:
 
-* Better pumphistory handling?
-* Detect & reboot on radio errors?
-* Figure out how long to wait for bolus response packet?
-* Rewrite installer to use binaries instead of installing Go (must be platform/SPI specific)
+* ✔ Better pumphistory handling?
+* ✔ Rewrite installer to use binaries instead of installing Go (must be platform/SPI specific)
 
 **Removing openaps command, mmeowlink, and decocare:**
 
