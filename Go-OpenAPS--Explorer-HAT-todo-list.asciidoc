@@ -17,6 +17,7 @@
 * ✔ ns-loop
 * MDT CGM stuff in oref0-ns-loop.sh
 * Track down other places where openaps is called
+* Once openaps dependency is gone, review openaps-install.sh, openaps-packages.sh install script, keep only what's needed in order to streamline the setup process.
 
 ## **Explorer HAT todo/wishlist:**
 
@@ -26,6 +27,8 @@
 * Better temp target input
 * status.js: on-screen pump suspend notification; show target(s) accurately; fix screen-scroll bug; on-screen reason for not looping(?)
 * Larger font sizes, with menu option to change between them
+* Large onscreen current BG with trend?
+* options to call different scripts from the menu for example in order to perform xdrip-js calibrations.
 
 ***
 
@@ -44,6 +47,10 @@
 * Pi/TI stick
 * PiOW/Explorer HAT
 * Pi3/Explorer HAT
+
+3. Finalise testing battery life, make recommendation for battery size
+
+4. Design cases, and give cases recommendations.
 
 ***
 
