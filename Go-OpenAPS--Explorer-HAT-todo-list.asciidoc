@@ -1,4 +1,4 @@
-**Todo list for integrating ecc1's medtronic Go package into OpenAPS:**
+## **Todo list for integrating ecc1's medtronic Go package into OpenAPS:**
 
 * ✔ Esc button presses
 * ✔ Set pump clock
@@ -10,14 +10,15 @@
 * Use oref0-setup.sh to put lines in .bash_profile to enable command line use of mdt tools
 * Store binaries/source choice from oref0-setup in oref0-runagain.sh
 
-**Deprecating openaps command, mmeowlink, and decocare:**
+
+## **Deprecating openaps command, mmeowlink, and decocare:**
 
 * Rewrite insulin_sensitivities_raw.json processor to not use openaps command
 * ✔ ns-loop
 * MDT CGM stuff in oref0-ns-loop.sh
 * Track down other places where openaps is called
 
-**Explorer HAT todo/wishlist:**
+## **Explorer HAT todo/wishlist:**
 
 * Migrate to systemd version of button control listener 
 * Menu options for adding carbs
@@ -25,3 +26,21 @@
 * Better temp target input
 * status.js: on-screen pump suspend notification; show target(s) accurately; fix screen-scroll bug; on-screen reason for not looping(?)
 * Larger font sizes, with menu option to change between them
+
+***
+
+## Testing checklist before 0.7.0 release supporting GO code:
+
+1. Check all pumps
+    * x12 (both US and WW)
+    * x15 (both US and WW)
+    * x22 (both US and WW)
+    * x23 (both US and WW)
+    * x54 (both US and WW)
+
+2. Check all hardware:
+* Edison/Explorer (OG Explorer Board)
+* Edison/Explorer
+* Pi/TI stick
+* PiOW/Explorer HAT
+* Pi3/Explorer HAT
