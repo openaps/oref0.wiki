@@ -29,6 +29,7 @@
 * Larger font sizes, with menu option to change between them
 * Large onscreen current BG with trend?
 * options to call different scripts from the menu for example in order to perform xdrip-js calibrations.
+* Turn off HAT at pi shutdown
 
 ***
 
