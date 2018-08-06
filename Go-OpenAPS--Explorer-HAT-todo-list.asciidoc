@@ -3,10 +3,10 @@
 * ✔ Esc button presses
 * ✔ Set pump clock
 * ✔ Resume pump
-* Pull MDT CGM from pump
+* Pull MDT CGM from pump (so close!!!)
 * ✔ Better pumphistory handling
 * ✔ Rewrite installer to use binaries instead of installing Go (must be platform/SPI specific)
-* Test UART compatibility 
+* ✔ Test UART compatibility 
 * Use oref0-setup.sh to put lines in .bash_profile to enable command line use of mdt tools
 * Store binaries/source choice from oref0-setup in oref0-runagain.sh
 
@@ -25,9 +25,9 @@
 * Menu options for adding carbs
 * Menu options for removing carbs 
 * Better temp target input
-* status.js: on-screen pump suspend notification; show target(s) accurately; fix screen-scroll bug; on-screen reason for not looping(?)
+* ✔ status.js: on-screen pump suspend notification; show target(s) accurately; fix screen-scroll bug; on-screen reason for not looping(?)
 * Larger font sizes, with menu option to change between them
-* Large onscreen current BG with trend?
+* ✔ Large onscreen current BG with trend?
 * options to call different scripts from the menu for example in order to perform xdrip-js calibrations.
 * Turn off HAT at pi shutdown
 
