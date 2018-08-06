@@ -22,8 +22,6 @@
 ## **Explorer HAT todo/wishlist:**
 
 * Migrate to systemd version of button control listener 
-* Menu options for adding carbs
-* Menu options for removing carbs 
 * Better temp target input
 * ✔ status.js: on-screen pump suspend notification; show target(s) accurately; fix screen-scroll bug; on-screen reason for not looping(?)
 * Larger font sizes, with menu option to change between them
