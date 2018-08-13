@@ -57,4 +57,4 @@
 
 * For hardware page of docs, a page describing different Pi types with pros/cons of each setup w/ links to purchase
 * An understanding Pi/HAT rig page, similar to this Edison/Explorer section: http://openaps.readthedocs.io/en/latest/docs/While%20You%20Wait%20For%20Gear/understanding-your-Explorer-Board-rig.html#edison-explorer-board-rig
-
+* Write docs for manually installing MRAA if ccprog is needed.
