@@ -3,25 +3,23 @@
 * ✔ Esc button presses
 * ✔ Set pump clock
 * ✔ Resume pump
-* Pull MDT CGM from pump (so close!!!)
+* ✔ Pull MDT CGM from pump
 * ✔ Better pumphistory handling
 * ✔ Rewrite installer to use binaries instead of installing Go (must be platform/SPI specific)
 * ✔ Test UART compatibility 
 * Use oref0-setup.sh to put lines in .bash_profile to enable command line use of mdt tools
-* Store binaries/source choice from oref0-setup in oref0-runagain.sh
-
 
 ## **Deprecating openaps command, mmeowlink, and decocare:**
 
 * Rewrite insulin_sensitivities_raw.json processor to not use openaps command
 * ✔ ns-loop
-* MDT CGM stuff in oref0-ns-loop.sh
+* ✔ MDT CGM stuff in oref0-ns-loop.sh
 * Track down other places where openaps is called
 * Once openaps dependency is gone, review openaps-install.sh, openaps-packages.sh install script, keep only what's needed in order to streamline the setup process.
 
 ## **Explorer HAT todo/wishlist:**
 
-* Migrate to systemd version of button control listener 
+* ✔ Migrate to systemd version of button control listener 
 * Better temp target input
 * ✔ status.js: on-screen pump suspend notification; show target(s) accurately; fix screen-scroll bug; on-screen reason for not looping(?)
 * Larger font sizes, with menu option to change between them
@@ -47,7 +45,7 @@
 * PiOW/Explorer HAT
 * Pi3/Explorer HAT
 
-3. Finalise testing battery life, make recommendation for battery size
+3. Finalize testing battery life, make recommendation for battery size
 
 4. Design cases, and give cases recommendations.
 
